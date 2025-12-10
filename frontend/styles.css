@@ -1,0 +1,248 @@
+/* BIO-ISAC Color Palette - Soft Blues and Grays */
+:root {
+  --bio-blue: #4a90e2;
+  --bio-blue-light: #6ba3e8;
+  --bio-blue-dark: #357abd;
+  --bio-gray: #6c757d;
+  --bio-gray-light: #e9ecef;
+  --bio-gray-dark: #495057;
+  --bio-bg: #f8f9fa;
+  --bio-white: #ffffff;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: var(--bio-bg);
+  color: var(--bio-gray-dark);
+  line-height: 1.6;
+}
+
+/* Traffic Light Styles */
+.traffic-light-container {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+  background: var(--bio-white);
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.traffic-light {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.traffic-light-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 3px solid transparent;
+  position: relative;
+}
+
+.traffic-light-circle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px currentColor;
+}
+
+.traffic-light-circle.red {
+  background-color: #dc3545;
+  animation: pulse-red 2s ease-in-out infinite;
+}
+
+.traffic-light-circle.yellow {
+  background-color: #ffc107;
+  animation: pulse-yellow 2s ease-in-out infinite;
+}
+
+.traffic-light-circle.green {
+  background-color: #28a745;
+  animation: pulse-green 2s ease-in-out infinite;
+}
+
+@keyframes pulse-red {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes pulse-yellow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes pulse-green {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* Header Styles */
+.bio-header {
+  background: var(--bio-white);
+  border-bottom: 1px solid var(--bio-gray-light);
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+}
+
+.bio-header h1 {
+  color: var(--bio-blue-dark);
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Page Content */
+.page-content {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 120px; /* Space for traffic light */
+}
+
+.page-title {
+  color: var(--bio-blue-dark);
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--bio-blue-light);
+}
+
+/* Threat Section Styles */
+.threat-section {
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  color: var(--bio-gray-dark);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  padding-left: 0.5rem;
+  border-left: 4px solid var(--bio-blue);
+}
+
+/* Threat Card Styles */
+.threat-card {
+  background: var(--bio-white);
+  border: 1px solid var(--bio-gray-light);
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  transition: box-shadow 0.2s ease;
+}
+
+.threat-card:hover {
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.15);
+}
+
+.threat-name {
+  color: var(--bio-blue-dark);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.threat-meta {
+  color: var(--bio-gray);
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.threat-description {
+  color: var(--bio-gray-dark);
+  line-height: 1.6;
+}
+
+.badge-status {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-left: 0.5rem;
+}
+
+.badge-active {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.badge-mitigated {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+/* Home Page Styles */
+.home-hero {
+  background: linear-gradient(135deg, var(--bio-blue-light) 0%, var(--bio-blue) 100%);
+  color: var(--bio-white);
+  padding: 3rem 2rem;
+  border-radius: 8px;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.home-hero h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.home-hero p {
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+.info-card {
+  background: var(--bio-white);
+  border: 1px solid var(--bio-gray-light);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.info-card h3 {
+  color: var(--bio-blue-dark);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+/* Footer Styles */
+.bio-footer {
+  background: var(--bio-gray-dark);
+  color: var(--bio-gray-light);
+  padding: 2rem;
+  margin-top: 4rem;
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .traffic-light-container {
+    top: 10px;
+    left: 10px;
+    padding: 10px;
+  }
+  
+  .traffic-light-circle {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .page-content {
+    padding: 1rem;
+    padding-top: 100px;
+  }
+  
+  .page-title {
+    font-size: 2rem;
+  }
+}
+
